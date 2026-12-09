@@ -12,6 +12,7 @@ In game, open `/xlsettings`, go to **Experimental → Custom Plugin Repositories
 | --- | --- | --- |
 | GearScout | Build gear and glam lists, track owned and missing pieces, and highlight missing loot. | [GearScout](https://github.com/Solterax/GearScout) |
 | Retainer Outfitter | Collect or recall ventures and equip saved retainer gear. | [Retainer Outfitter](https://github.com/Solterax/RetainerOutfitter) |
+| Retainer Transfer | Deposit and withdraw items in bulk between your inventory and the open retainer. | [Retainer Transfer](https://github.com/Solterax/RetainerTransfer) |
 | Saddlebag Manager | Deposit and withdraw items in bulk between inventory and the Chocobo Saddlebag. | [Saddlebag Manager](https://github.com/Solterax/SaddlebagManager) |
 | SubMaterialNQ | Lower the quality of whitelisted items in your personal inventory. | [SubMaterialNQ](https://github.com/Solterax/SubMaterialNQ) |
 | Workshoppa | Manage company workshop projects and turn in materials. | [Workshoppa](https://github.com/Solterax/Workshoppa) |
