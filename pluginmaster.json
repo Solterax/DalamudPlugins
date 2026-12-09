@@ -53,8 +53,8 @@
     "Author": "Solterax",
     "Name": "Retainer Transfer",
     "InternalName": "RetainerTransfer",
-    "AssemblyVersion": "0.1.0.0",
-    "Description": "Deposit or withdraw items and crystals between your inventory and the open retainer. Ctrl-click to start, click Pause to stop.",
+    "AssemblyVersion": "0.1.1.0",
+    "Description": "Deposit or withdraw items and optional crystals between your inventory and the open retainer. Ctrl-click to start, click Pause to stop.",
     "Punchline": "Move your inventory to or from the open retainer.",
     "RepoUrl": "https://github.com/Solterax/RetainerTransfer",
     "ApplicableVersion": "any",
@@ -64,9 +64,9 @@
       "inventory"
     ],
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Solterax/RetainerTransfer/releases/download/v0.1.0/RetainerTransfer-plugin.zip",
-    "DownloadLinkUpdate": "https://github.com/Solterax/RetainerTransfer/releases/download/v0.1.0/RetainerTransfer-plugin.zip",
-    "LastUpdate": "1796854623"
+    "DownloadLinkInstall": "https://github.com/Solterax/RetainerTransfer/releases/download/v0.1.1/RetainerTransfer-plugin.zip",
+    "DownloadLinkUpdate": "https://github.com/Solterax/RetainerTransfer/releases/download/v0.1.1/RetainerTransfer-plugin.zip",
+    "LastUpdate": "1796855022"
   },
   {
     "Author": "Solterax",
