@@ -10,6 +10,7 @@ In game, open `/xlsettings`, go to **Experimental → Custom Plugin Repositories
 
 | Plugin | Description | Source and releases |
 | --- | --- | --- |
+| CC Daily Goal | Track daily Crystalline Conflict matches against a personal target. | [CC Daily Goal](https://github.com/Solterax/CCDailyGoal) |
 | GearScout | Build gear and glam lists, track owned and missing pieces, and highlight missing loot. | [GearScout](https://github.com/Solterax/GearScout) |
 | Retainer Outfitter | Collect or recall ventures and equip saved retainer gear. | [Retainer Outfitter](https://github.com/Solterax/RetainerOutfitter) |
 | Retainer Transfer | Deposit and withdraw items in bulk between your inventory and the open retainer. | [Retainer Transfer](https://github.com/Solterax/RetainerTransfer) |
