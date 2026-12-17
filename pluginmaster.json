@@ -20,6 +20,30 @@
   },
   {
     "Author": "Solterax",
+    "Name": "Duty Picker",
+    "InternalName": "DutyPicker",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Use /dutypicker to search unlocked duties, filter by category and register one duty with Duty Finder. Accept the ready prompt yourself.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Solterax/DutyPicker",
+    "Tags": [
+      "duty",
+      "finder",
+      "queue"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Find a duty by name and queue it with one click.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Solterax/DutyPicker/releases/download/v1.0.0/DutyPicker-plugin.zip",
+    "DownloadLinkUpdate": "https://github.com/Solterax/DutyPicker/releases/download/v1.0.0/DutyPicker-plugin.zip",
+    "LastUpdate": "1797470094"
+  },
+  {
+    "Author": "Solterax",
     "Name": "GearScout",
     "InternalName": "GearScout",
     "AssemblyVersion": "0.16.0.0",
