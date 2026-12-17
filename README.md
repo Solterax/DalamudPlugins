@@ -12,7 +12,7 @@ In game, open `/xlsettings`, go to **Experimental → Custom Plugin Repositories
 | --- | --- | --- |
 | CC Daily Goal | Track daily Crystalline Conflict matches against a personal target. | [CC Daily Goal](https://github.com/Solterax/CCDailyGoal) |
 | Duty Picker | Queue a duty for a set number of runs and stop after the current run. | [Duty Picker](https://github.com/Solterax/DutyPicker) |
-| FC Commands | Invite nearby players and allow selected characters to use /fcleave. | [FC Commands](https://github.com/Solterax/FCCommands) |
+| FC Commands | Invite players by name across zones and allow selected characters to use /fcleave. | [FC Commands](https://github.com/Solterax/FCCommands) |
 | GearScout | Build gear and glam lists, track owned and missing pieces, and highlight missing loot. | [GearScout](https://github.com/Solterax/GearScout) |
 | Retainer Outfitter | Collect or recall ventures and equip saved retainer gear. | [Retainer Outfitter](https://github.com/Solterax/RetainerOutfitter) |
 | Retainer Transfer | Deposit and withdraw items in bulk between your inventory and the open retainer. | [Retainer Transfer](https://github.com/Solterax/RetainerTransfer) |
