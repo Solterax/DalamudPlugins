@@ -205,5 +205,24 @@
     "DownloadLinkUpdate": "https://github.com/Solterax/Workshoppa/releases/download/v9.11.10/latest.zip",
     "IsTestingExclusive": false,
     "IsHide": false
+  },
+  {
+    "Author": "Solterax",
+    "Name": "XL Update",
+    "InternalName": "XLUpdate",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Use /xlcheck to list eligible updates or /xlupdate to install them and report results in chat. Update XL Update itself through /xlplugins. Enable only one version of these commands, standalone or Simple Tweaks.",
+    "Punchline": "Check and install Dalamud plugin updates from chat.",
+    "RepoUrl": "https://github.com/Solterax/XLUpdate",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "commands",
+      "plugins",
+      "updates"
+    ],
+    "DownloadLinkInstall": "https://github.com/Solterax/XLUpdate/releases/download/v1.0.0/XLUpdate-plugin.zip",
+    "DownloadLinkUpdate": "https://github.com/Solterax/XLUpdate/releases/download/v1.0.0/XLUpdate-plugin.zip",
+    "LastUpdate": 1797909144
   }
 ]
