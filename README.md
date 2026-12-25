@@ -11,7 +11,7 @@ In game, open `/xlsettings`, go to **Experimental → Custom Plugin Repositories
 | Plugin | Description | Source and releases |
 | --- | --- | --- |
 | CC Daily Goal | Track daily Crystalline Conflict matches against a personal target. | [CC Daily Goal](https://github.com/Solterax/CCDailyGoal) |
-| Craft Pivot | Plan each crafting step with live conditions and Stellar action limits. | [Craft Pivot](https://github.com/Solterax/CraftPivot) |
+| Craft Pivot | Plan each step with live conditions or enable Auto for one craft. | [Craft Pivot](https://github.com/Solterax/CraftPivot) |
 | Duty Picker | Queue a duty for a set number of runs and stop after the current run. | [Duty Picker](https://github.com/Solterax/DutyPicker) |
 | Extra Commands | Check resets, right-click items to see their uses, and manage plugins and Free Company membership. Use only one XL Update provider. | [Extra Commands](https://github.com/Solterax/FCCommands) |
 | GearScout | Build gear and glam lists, track owned and missing pieces, and highlight missing loot. | [GearScout](https://github.com/Solterax/GearScout) |
